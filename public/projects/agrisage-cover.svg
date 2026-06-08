@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="AgriSage recommendation preview">
+  <rect width="1200" height="800" fill="#101407"/>
+  <rect x="90" y="90" width="1020" height="620" fill="#0A0A10" stroke="#F5C842" stroke-width="2"/>
+  <g fill="none" stroke="#00E5A0" stroke-width="5">
+    <path d="M260 560 C280 410 360 320 510 270"/>
+    <path d="M500 560 C520 410 600 320 750 270"/>
+    <path d="M740 560 C760 410 840 320 990 270"/>
+  </g>
+  <g fill="#F5C842">
+    <circle cx="510" cy="270" r="26"/>
+    <circle cx="750" cy="270" r="26"/>
+    <circle cx="990" cy="270" r="26"/>
+  </g>
+  <text x="110" y="155" fill="#F2F2FA" font-family="monospace" font-size="42">AgriSage</text>
+  <text x="110" y="205" fill="#9898B0" font-family="monospace" font-size="22">soil metrics + crop plans + weather advice</text>
+</svg>

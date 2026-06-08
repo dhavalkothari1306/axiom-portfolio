@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050508"/>
+      <stop offset="1" stop-color="#080A18"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="50%" cy="55%" r="55%">
+      <stop offset="0" stop-color="#8B7FFF" stop-opacity="0.45"/>
+      <stop offset="1" stop-color="#8B7FFF" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <g opacity="0.55" stroke="#8B7FFF" stroke-width="2" fill="none">
+    <path d="M140 560 C 260 420, 420 640, 540 520 S 820 440, 980 520"/>
+    <path d="M140 620 C 280 520, 420 720, 560 600 S 840 520, 1040 610" opacity="0.6"/>
+  </g>
+  <g opacity="0.25" fill="none" stroke="#8B7FFF">
+    <rect x="120" y="120" width="960" height="560" rx="10"/>
+    <path d="M120 220 H1080"/>
+    <path d="M120 320 H1080" opacity="0.35"/>
+    <path d="M120 420 H1080" opacity="0.2"/>
+  </g>
+  <text x="120" y="185" fill="#F2F2FA" font-family="monospace" font-size="22" opacity="0.9">CustomerIQ</text>
+  <text x="120" y="210" fill="#8B7FFF" font-family="monospace" font-size="14" opacity="0.9">Churn " Risk tiers " AI briefs</text>
+</svg>
+

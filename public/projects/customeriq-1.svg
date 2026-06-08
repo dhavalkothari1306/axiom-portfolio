@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#0A0A10"/>
+  <g fill="none" stroke="#8B7FFF" opacity="0.35">
+    <path d="M140 520 L300 460 L430 520 L560 410 L720 460 L920 360 L1060 420" stroke-width="3"/>
+    <path d="M140 600 L320 560 L470 610 L620 520 L760 560 L940 490 L1060 520" stroke-width="2" opacity="0.7"/>
+  </g>
+  <g opacity="0.15" stroke="#F2F2FA">
+    <rect x="120" y="140" width="960" height="520" rx="12" fill="none"/>
+    <path d="M120 230 H1080" fill="none"/>
+  </g>
+  <text x="120" y="205" fill="#F2F2FA" font-family="monospace" font-size="18">Segment drivers + AI retention briefs</text>
+</svg>
+

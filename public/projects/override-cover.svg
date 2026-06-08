@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Operation Override game preview">
+  <rect width="1200" height="800" fill="#180A0A"/>
+  <rect x="90" y="90" width="1020" height="620" fill="#0A0A10" stroke="#FF4D1F" stroke-width="2"/>
+  <g stroke="#FF4D1F" stroke-width="4" fill="none">
+    <path d="M180 220 H1020 M180 360 H1020 M180 500 H1020"/>
+    <path d="M300 150 V650 M500 150 V650 M700 150 V650 M900 150 V650"/>
+  </g>
+  <rect x="300" y="360" width="200" height="140" fill="#FF4D1F" opacity="0.85"/>
+  <rect x="700" y="220" width="200" height="140" fill="#00E5A0" opacity="0.8"/>
+  <text x="120" y="155" fill="#F2F2FA" font-family="monospace" font-size="42">Operation Override</text>
+  <text x="120" y="205" fill="#9898B0" font-family="monospace" font-size="22">interactive strategy interface</text>
+</svg>

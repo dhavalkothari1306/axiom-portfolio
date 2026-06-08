@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="FinGuard alert dashboard">
+  <rect width="1200" height="800" fill="#050508"/>
+  <rect x="120" y="110" width="960" height="580" fill="#12121A" stroke="#252535"/>
+  <rect x="170" y="170" width="320" height="130" fill="#071510" stroke="#00E5A0"/>
+  <rect x="530" y="170" width="500" height="360" fill="#0A0A10" stroke="#30303F"/>
+  <g fill="#FF4D1F">
+    <rect x="570" y="220" width="420" height="22"/>
+    <rect x="570" y="280" width="360" height="22"/>
+    <rect x="570" y="340" width="390" height="22"/>
+  </g>
+  <text x="170" y="610" fill="#00E5A0" font-family="monospace" font-size="28">WebSocket alerts + fraud rules</text>
+</svg>

@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="FinGuard interface preview">
+  <rect width="1200" height="800" fill="#071510"/>
+  <rect x="80" y="80" width="1040" height="640" fill="#0A0A10" stroke="#00E5A0" stroke-width="2"/>
+  <path d="M150 570 C260 420 360 460 470 300 S690 210 790 330 940 460 1050 210" fill="none" stroke="#00E5A0" stroke-width="8"/>
+  <g fill="#00E5A0">
+    <circle cx="150" cy="570" r="12"/>
+    <circle cx="470" cy="300" r="12"/>
+    <circle cx="790" cy="330" r="12"/>
+    <circle cx="1050" cy="210" r="12"/>
+  </g>
+  <text x="100" y="140" fill="#F2F2FA" font-family="monospace" font-size="42">FinGuard</text>
+  <text x="100" y="190" fill="#9898B0" font-family="monospace" font-size="22">real-time transaction monitoring</text>
+</svg>

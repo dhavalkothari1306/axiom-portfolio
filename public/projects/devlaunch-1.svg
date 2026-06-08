@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#09121A" />
+  <rect x="100" y="140" width="940" height="520" rx="38" fill="#10222F" />
+  <rect x="140" y="180" width="220" height="18" rx="9" fill="#1E3A4D" />
+  <rect x="140" y="210" width="420" height="18" rx="9" fill="#1E3A4D" />
+  <rect x="140" y="260" width="320" height="28" rx="12" fill="#12202A" />
+  <rect x="140" y="300" width="160" height="28" rx="12" fill="#F5C842" />
+  <rect x="140" y="350" width="360" height="22" rx="11" fill="#1E3A4D" />
+  <rect x="140" y="390" width="180" height="18" rx="9" fill="#1E3A4D" />
+  <rect x="540" y="260" width="420" height="220" rx="28" fill="#0D2A36" />
+  <rect x="560" y="290" width="340" height="32" rx="16" fill="#192F3F" />
+  <rect x="560" y="340" width="240" height="20" rx="10" fill="#6FC4FF" />
+  <rect x="560" y="370" width="120" height="20" rx="10" fill="#74D2FF" />
+  <rect x="560" y="410" width="220" height="22" rx="11" fill="#1E3A4D" />
+  <rect x="560" y="450" width="260" height="14" rx="7" fill="#0F2A33" />
+  <rect x="560" y="480" width="180" height="14" rx="7" fill="#0F2A33" />
+  <circle cx="840" cy="200" r="30" fill="#F5C842" opacity="0.18" />
+  <circle cx="860" cy="200" r="8" fill="#F5C842" />
+  <circle cx="840" cy="260" r="30" fill="#74D2FF" opacity="0.18" />
+  <circle cx="860" cy="260" r="8" fill="#74D2FF" />
+  <text x="600" y="730" text-anchor="middle" font-family="Inter, sans-serif" font-size="28" fill="#ffffff">Workspace metrics · team access · auth flows</text>
+</svg>

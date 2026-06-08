@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#0A0A10"/>
+  <g opacity="0.25" fill="none" stroke="#FF4D1F">
+    <rect x="160" y="150" width="880" height="500" rx="14"/>
+    <path d="M200 250 H1000"/>
+    <path d="M200 310 H920" opacity="0.6"/>
+    <path d="M200 370 H980" opacity="0.4"/>
+    <path d="M200 430 H900" opacity="0.3"/>
+  </g>
+  <text x="160" y="225" fill="#F2F2FA" font-family="monospace" font-size="18">Structured JSON feedback rendered in UI</text>
+</svg>
+

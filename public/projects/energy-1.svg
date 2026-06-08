@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="Energy Optimization scheduler">
+  <rect width="1200" height="800" fill="#050508"/>
+  <rect x="140" y="120" width="920" height="560" fill="#12121A" stroke="#30303F"/>
+  <g fill="#8B7FFF">
+    <rect x="210" y="500" width="90" height="90"/>
+    <rect x="340" y="430" width="90" height="160"/>
+    <rect x="470" y="350" width="90" height="240"/>
+    <rect x="600" y="280" width="90" height="310"/>
+    <rect x="730" y="390" width="90" height="200"/>
+    <rect x="860" y="240" width="90" height="350"/>
+  </g>
+  <text x="210" y="200" fill="#F2F2FA" font-family="monospace" font-size="34">Random Forest forecast</text>
+  <text x="210" y="245" fill="#9898B0" font-family="monospace" font-size="22">smart load windows</text>
+</svg>

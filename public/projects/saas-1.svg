@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#0A0A10"/>
+  <g fill="none" stroke="#F5C842" opacity="0.25">
+    <rect x="120" y="150" width="960" height="500" rx="12"/>
+    <path d="M120 240 H1080"/>
+  </g>
+  <g opacity="0.6" fill="none" stroke="#F5C842" stroke-width="3">
+    <path d="M180 560 L300 520 L410 540 L520 480 L630 500 L780 430 L1020 470"/>
+  </g>
+  <text x="120" y="215" fill="#F2F2FA" font-family="monospace" font-size="18">Cohort analytics + AI briefs</text>
+</svg>
+

@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#0A0A10"/>
+  <g opacity="0.22" fill="none" stroke="#00E5A0">
+    <rect x="120" y="160" width="960" height="500" rx="12"/>
+    <path d="M120 240 H1080"/>
+    <path d="M440 240 V660"/>
+    <path d="M760 240 V660" opacity="0.55"/>
+  </g>
+  <g opacity="0.28" fill="#00E5A0">
+    <rect x="160" y="290" width="240" height="70" rx="10"/>
+    <rect x="160" y="380" width="240" height="70" rx="10" opacity="0.65"/>
+    <rect x="480" y="320" width="240" height="70" rx="10" opacity="0.55"/>
+    <rect x="800" y="340" width="240" height="70" rx="10" opacity="0.45"/>
+  </g>
+  <text x="120" y="215" fill="#F2F2FA" font-family="monospace" font-size="18">Real-time updates across clients</text>
+</svg>
+

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800" role="img" aria-label="AgriSage fertilizer plan screen">
+  <rect width="1200" height="800" fill="#050508"/>
+  <rect x="130" y="120" width="940" height="560" fill="#12121A" stroke="#30303F"/>
+  <rect x="180" y="180" width="250" height="310" fill="#0A0A10" stroke="#F5C842"/>
+  <rect x="470" y="180" width="550" height="80" fill="#071510" stroke="#00E5A0"/>
+  <rect x="470" y="300" width="550" height="80" fill="#071510" stroke="#00E5A0"/>
+  <rect x="470" y="420" width="550" height="80" fill="#071510" stroke="#00E5A0"/>
+  <text x="180" y="590" fill="#F5C842" font-family="monospace" font-size="28">localized fertilizer schedule</text>
+</svg>

@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#050508"/>
+      <stop offset="1" stop-color="#071510"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="55%" cy="55%" r="55%">
+      <stop offset="0" stop-color="#00E5A0" stop-opacity="0.32"/>
+      <stop offset="1" stop-color="#00E5A0" stop-opacity="0"/>
+    </radialGradient>
+  </defs>
+  <rect width="1200" height="800" fill="url(#bg)"/>
+  <rect width="1200" height="800" fill="url(#glow)"/>
+  <g opacity="0.26" fill="none" stroke="#00E5A0">
+    <rect x="120" y="160" width="960" height="500" rx="12"/>
+    <path d="M120 240 H1080"/>
+    <path d="M440 240 V660" opacity="0.45"/>
+    <path d="M760 240 V660" opacity="0.35"/>
+  </g>
+  <g opacity="0.5" fill="#00E5A0">
+    <rect x="160" y="290" width="240" height="70" rx="10" opacity="0.15"/>
+    <rect x="480" y="310" width="240" height="70" rx="10" opacity="0.12"/>
+    <rect x="800" y="330" width="240" height="70" rx="10" opacity="0.10"/>
+  </g>
+  <text x="120" y="215" fill="#F2F2FA" font-family="monospace" font-size="22" opacity="0.9">Task Manager</text>
+  <text x="120" y="240" fill="#00E5A0" font-family="monospace" font-size="14" opacity="0.9">Kanban " JWT " WebSockets</text>
+</svg>
+
